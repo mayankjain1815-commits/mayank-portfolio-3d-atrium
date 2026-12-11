@@ -1,0 +1,74 @@
+{
+  "identity": {
+    "name": "Mayank Jain",
+    "roleTitle": "Backend & AI/ML Engineer",
+    "domain": "mayankjain1815-commits.github.io",
+    "location": "Bangalore, India",
+    "timezone": "Asia/Kolkata"
+  },
+  "about": {
+    "headline": "Backend systems, AI/ML projects, and data tools built to be explained.",
+    "intro": "2nd-year EEE student in Bangalore. I build practical AI/ML and backend projects from scratch, with offline-first demos and clear trade-offs.",
+    "bio": [
+      "Most of my public work spans TypeScript infrastructure, Python ML backends, and agent tooling. I care about readable implementations, testable pipelines, and systems that still run without external keys.",
+      "Recent work includes multi-provider routing, security scanning agents, forecast verification with explainability, and a multi-project AI/ML portfolio with a Flask Word Atlas API."
+    ],
+    "availability": "Open to internships, hackathons, and collaborations",
+    "contactLabel": "Email",
+    "contactValue": "mayankjain1815@gmail.com",
+    "links": [
+      ["GitHub", "https://github.com/mayankjain1815-commits"]
+    ],
+    "scope": ["Backend", "AI/ML", "Agents", "Data & APIs"],
+    "blocks": [
+      ["Stack", ["Python", "TypeScript", "JavaScript", "Flask", "Node.js", "React", "scikit-learn", "XGBoost"]],
+      ["Focus", ["Offline-first demos", "RAG & agents", "MLOps/drift", "API design & testing"]]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "btq",
+      "title": "OmniRoute",
+      "kind": "Infrastructure · TypeScript",
+      "headline": "Unified AI proxy/router across 291 providers with fallback, pooling, and cost control.",
+      "desc": "One OpenAI-compatible endpoint that routes requests across many LLM providers, with automatic fallback, quota pooling, and cost-aware controls. Public repo snapshot: 6 stars, last updated 2026-10-07.",
+      "tags": ["TypeScript", "LLM routing", "fallback", "cost control", "proxy"],
+      "captions": ["Routing", "Reliability"],
+      "role": "Contributor/maintainer (public repo)",
+      "url": "https://github.com/mayankjain1815-commits/OmniRoute"
+    },
+    {
+      "slot": "shield-tower",
+      "title": "Strix",
+      "kind": "Security · Python",
+      "headline": "AI-powered security agent that scans codebases and PRs for vulnerabilities in CI/CD.",
+      "desc": "Agent-driven security scanning focused on code and pull requests, designed to surface issues earlier in CI pipelines. Public repo snapshot: 4 stars, last updated 2026-11-11.",
+      "tags": ["Python", "security", "CI/CD", "code scanning", "agents"],
+      "captions": ["Scanning", "CI workflow"],
+      "role": "Contributor/maintainer (public repo)",
+      "url": "https://github.com/mayankjain1815-commits/strix"
+    },
+    {
+      "slot": "bynar",
+      "title": "sih-main (SIH 2026)",
+      "kind": "Hackathon ML · Python",
+      "headline": "District-level weather forecast verification with SHAP explanations (SIH 2026 national round).",
+      "desc": "Predicts where India’s medium-range forecasts are likely to bust (district-level) with XGBoost + FastAPI + React, explained via SHAP. Problem statement 26079 (Ministry of Earth Sciences). Public repo snapshot: 4 stars, last updated 2026-10-02.",
+      "tags": ["Python", "XGBoost", "FastAPI", "React", "SHAP"],
+      "captions": ["Forecast risk", "Explainability"],
+      "role": "Team project (public repo)",
+      "url": "https://github.com/Bhushan2318/sih-main"
+    },
+    {
+      "slot": "map",
+      "title": "AI/ML Portfolio (source)",
+      "kind": "Portfolio · Python/Node",
+      "headline": "Eight self-contained AI/ML projects plus a Flask atlas API, built from scratch and offline-first.",
+      "desc": "Projects covering agents, RAG, drift monitoring, disaster forecasting, IoT command tooling, and more. Each ships deterministic demo mode, tests, and upgrade paths to real APIs/feeds when configured. Includes a read-only Flask Word Atlas API and embedded offline data.",
+      "tags": ["Python", "Flask", "pytest", "Node 22", "React", "offline-first"],
+      "captions": ["Projects", "Atlas API"],
+      "role": "Author",
+      "url": "https://github.com/mayankjain1815-commits/ai-ml-portfolio"
+    }
+  ]
+}
