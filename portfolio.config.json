@@ -2,16 +2,16 @@
   "identity": {
     "name": "Mayank Jain",
     "roleTitle": "Backend & AI/ML Engineer",
-    "domain": "mayankjain1815-commits.github.io",
+    "domain": "github.com/mayankjain1815-commits",
     "location": "Bangalore, India",
     "timezone": "Asia/Kolkata"
   },
   "about": {
     "headline": "Backend systems, AI/ML projects, and data tools built to be explained.",
-    "intro": "2nd-year EEE student in Bangalore. I build practical AI/ML and backend projects from scratch, with offline-first demos and clear trade-offs.",
+    "intro": "2nd-year EEE student in Bangalore. I build practical AI/ML and backend projects from scratch, with offline-first demos, clear trade-offs, and full run instructions.",
     "bio": [
-      "Most of my public work spans TypeScript infrastructure, Python ML backends, and agent tooling. I care about readable implementations, testable pipelines, and systems that still run without external keys.",
-      "Recent work includes multi-provider routing, security scanning agents, forecast verification with explainability, and a multi-project AI/ML portfolio with a Flask Word Atlas API."
+      "I work across TypeScript infrastructure, Python ML backends, and agent tooling. I care about readable implementations, testable pipelines, and systems that run offline-first with honest upgrade paths.",
+      "Public work includes OmniRoute (routing/proxy), Strix (security agents), SIH 2026 forecast verification (XGBoost + SHAP), and an 8-project AI/ML portfolio with a Flask Word Atlas API. Full details for every repo are in mayank-portfolio-3d-atrium (repo_details.json + local API)."
     ],
     "availability": "Open to internships, hackathons, and collaborations",
     "contactLabel": "Email",
@@ -19,10 +19,20 @@
     "links": [
       ["GitHub", "https://github.com/mayankjain1815-commits"]
     ],
-    "scope": ["Backend", "AI/ML", "Agents", "Data & APIs"],
+    "scope": ["Backend", "AI/ML", "Agents", "Systems"],
     "blocks": [
-      ["Stack", ["Python", "TypeScript", "JavaScript", "Flask", "Node.js", "React", "scikit-learn", "XGBoost"]],
-      ["Focus", ["Offline-first demos", "RAG & agents", "MLOps/drift", "API design & testing"]]
+      ["Core stack", ["Python", "TypeScript", "JavaScript", "Flask", "Node.js", "React", "XGBoost", "scikit-learn"]],
+      ["What I build", ["Offline-first demos", "RAG & agents", "MLOps/drift", "APIs & testing", "IoT/alerts"]],
+      ["Featured (Atrium slots)", ["OmniRoute (TS): proxy/router + dashboard", "Strix (Python): CI security agent", "sih-main (Py/FastAPI/React/XGBoost): forecast + SHAP", "AI/ML Portfolio (Py/Node): 8 projects + Word Atlas API"]],
+      ["Infrastructure / Tools", ["OmniRoute", "n8n (workflow/agents)", "CITADEL (agent proxy/guardrails)"]],
+      ["Security / Agents", ["Strix", "Agent-Memory-Guard", "AI-Slop-Detector", "TrustBoost-PII-Sanitizer", "Doclify", "MirrorGPT"]],
+      ["Finance / AI", ["Agent-Wallet-SDK", "AI-Trading-Bot", "Marketinsight"]],
+      ["ML / Data", ["Feature-Engine", "Movie-Recommendation-System", "ignite (fork)"]],
+      ["Apps / Civic / Media", ["CleanConnect", "Next-Role", "ShoppingGPT", "Synapse", "jarvis-mac"]],
+      ["Hardware / IoT", ["aera-1 (SystemVerilog)", "sentinel-iot-disaster-command"]],
+      ["Portfolio repos", ["mayank-portfolio-3d-atrium (this site)", "ai-ml-portfolio (source)", "mayankjain1815-commits (profile)"]],
+      ["Full details (no mistakes)", ["All 26 repos: see repo_details.json + API (server_8780.py). For a browsable view, open repo_viewer.html (served locally) to see every repo’s frontend/backend/architecture."]]
+
     ]
   },
   "projects": [
@@ -31,8 +41,8 @@
       "title": "OmniRoute",
       "kind": "Infrastructure · TypeScript",
       "headline": "Unified AI proxy/router across 291 providers with fallback, pooling, and cost control.",
-      "desc": "One OpenAI-compatible endpoint that routes requests across many LLM providers, with automatic fallback, quota pooling, and cost-aware controls. Public repo snapshot: 6 stars, last updated 2026-10-07.",
-      "tags": ["TypeScript", "LLM routing", "fallback", "cost control", "proxy"],
+      "desc": "One OpenAI-compatible endpoint across many LLM providers with automatic fallback, quota pooling, cost control, and ~1.53B free-token budgeting (honest pool-deduped math). Repo: mayankjain1815-commits/OmniRoute (MIT, 7★). Frontend: dashboard UI; Backend: Node/TypeScript proxy/router with provider adapters and budget endpoints. Architecture: RTK+Caveman compression, 43 pools, 19 routing strategies.",
+      "tags": ["TypeScript", "LLM routing", "fallback", "proxy", "cost control"],
       "captions": ["Routing", "Reliability"],
       "role": "Contributor/maintainer (public repo)",
       "url": "https://github.com/mayankjain1815-commits/OmniRoute"
@@ -42,8 +52,8 @@
       "title": "Strix",
       "kind": "Security · Python",
       "headline": "AI-powered security agent that scans codebases and PRs for vulnerabilities in CI/CD.",
-      "desc": "Agent-driven security scanning focused on code and pull requests, designed to surface issues earlier in CI pipelines. Public repo snapshot: 4 stars, last updated 2026-11-11.",
-      "tags": ["Python", "security", "CI/CD", "code scanning", "agents"],
+      "desc": "Agent-driven security scanning (recon → exploit → validate with real PoCs, not regex-only) with multi-agent orchestration and GitHub Actions integration. Repo: mayankjain1815-commits/strix (Apache-2.0, 5★). Frontend: CLI + CI/PR annotations/reports; Backend: Python agent runtime. Architecture: real exploit validation to reduce false positives.",
+      "tags": ["Python", "security", "CI/CD", "agents", "vulnerability scanning"],
       "captions": ["Scanning", "CI workflow"],
       "role": "Contributor/maintainer (public repo)",
       "url": "https://github.com/mayankjain1815-commits/strix"
@@ -51,22 +61,22 @@
     {
       "slot": "bynar",
       "title": "sih-main (SIH 2026)",
-      "kind": "Hackathon ML · Python",
+      "kind": "Hackathon ML · Python/React",
       "headline": "District-level weather forecast verification with SHAP explanations (SIH 2026 national round).",
-      "desc": "Predicts where India’s medium-range forecasts are likely to bust (district-level) with XGBoost + FastAPI + React, explained via SHAP. Problem statement 26079 (Ministry of Earth Sciences). Public repo snapshot: 4 stars, last updated 2026-10-02.",
+      "desc": "Predicts where India’s medium-range forecasts will bust (district-level) with XGBoost + FastAPI + React, explained via SHAP (SIH 2026 PS 26079, MoES). Repo: mayankjain1815-commits/sih-main fork of Bhushan2318/sih-main (MIT upstream, synced to 28fc079). Frontend: React (forecast/SHAP/district views); Backend: FastAPI + XGBoost + SHAP pipelines.",
       "tags": ["Python", "XGBoost", "FastAPI", "React", "SHAP"],
       "captions": ["Forecast risk", "Explainability"],
-      "role": "Team project (public repo)",
-      "url": "https://github.com/Bhushan2318/sih-main"
+      "role": "Team project (public repo/fork)",
+      "url": "https://github.com/mayankjain1815-commits/sih-main"
     },
     {
       "slot": "map",
       "title": "AI/ML Portfolio (source)",
       "kind": "Portfolio · Python/Node",
-      "headline": "Eight self-contained AI/ML projects plus a Flask atlas API, built from scratch and offline-first.",
-      "desc": "Projects covering agents, RAG, drift monitoring, disaster forecasting, IoT command tooling, and more. Each ships deterministic demo mode, tests, and upgrade paths to real APIs/feeds when configured. Includes a read-only Flask Word Atlas API and embedded offline data.",
-      "tags": ["Python", "Flask", "pytest", "Node 22", "React", "offline-first"],
-      "captions": ["Projects", "Atlas API"],
+      "headline": "Eight self-contained AI/ML projects plus a Flask Word Atlas API, offline-first demos, 254 tests, CI.",
+      "desc": "Projects: Orbit Voice Assistant (Flask+Web Speech, 5101), Crew Engine, RAG Studio, Model Watch (Flask dashboard 5104), Skill Forge, GH Activity Forge, Disaster Watch (Flask 5107), SENTINEL IoT (Node/React/SQLite 5108–5109). Backend: Flask Word Atlas API (backend/word_atlas). Frontend: this Atrium is the new landing page; projects have their own UIs. Full details for all 26 repos: mayank-portfolio-3d-atrium repo (repo_details.json + API on port 8780).",
+      "tags": ["Python", "Flask", "Node 22", "React", "offline-first", "pytest"],
+      "captions": ["8 projects", "All 26 repos documented"],
       "role": "Author",
       "url": "https://github.com/mayankjain1815-commits/ai-ml-portfolio"
     }
