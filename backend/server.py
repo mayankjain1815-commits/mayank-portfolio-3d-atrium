@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-\"\"\"
+"""
 Minimal portfolio API for the 3D Atrium site.
 
 Serves:
   GET /api/health
   GET /api/featured           -> featured_slots from repo_details.json
-  GET /api/repos              -> all_repos (from repo_details.json)
-  GET /api/repo/<slug>        -> details for a repo by slug (matches repo slug in repo_details.json entries)
+  GET /api/repos              -> all_repos from repo_details.json
+  GET /api/all                -> combined {featured_slots, all_repos}
+  GET /api/repo/<slug>        -> details by slug (searches featured_slots then all_repos)
 
 Run:
-  cd backend && python3 -m pip install -r requirements.txt
-  python3 server.py   # http://127.0.0.1:8778
-\"\"\"
+  cd backend && python3 server.py   # http://127.0.0.1:8778
+"""
 from __future__ import annotations
 
 import json
@@ -26,13 +26,12 @@ PORT = 8778
 
 def load_details():
     if not REPO_DETAILS.exists():
-        return {"featured_slots": [], "all_repos_note": "repo_details.json not found"}
+        return {"featured_slots": [], "all_repos": [], "all_repos_note": "repo_details.json not found"}
     with open(REPO_DETAILS, "r", encoding="utf-8") as f:
         return json.load(f)
 
 
 def slug_from_repo_url(url: str) -> str:
-    # https://github.com/owner/name -> name
     parts = [p for p in (url or "").rstrip("/").split("/") if p]
     return parts[-1] if parts else ""
 
@@ -40,13 +39,18 @@ def slug_from_repo_url(url: str) -> str:
 def find_repo_by_slug(data: dict, slug: str):
     slug_l = (slug or "").lower().strip()
     for item in data.get("featured_slots", []):
-        if slug_from_repo_url(item.get("url", "")).lower() == slug_l or (item.get("title") or "").lower().replace(" ", "-") == slug_l:
+        repo_slug = slug_from_repo_url(item.get("url", "")).lower()
+        if item.get("slug", "").lower() == slug_l or repo_slug == slug_l or (item.get("title") or "").lower().replace(" ", "-") == slug_l:
+            return item
+    for item in data.get("all_repos", []):
+        repo_slug = slug_from_repo_url(item.get("url", "")).lower()
+        if item.get("slug", "").lower() == slug_l or repo_slug == slug_l or (item.get("name") or "").lower().replace(" ", "-") == slug_l:
             return item
     return None
 
 
 class Handler(BaseHTTPRequestHandler):
-    def _json(self, code: int, payload: dict | list):
+    def _json(self, code: int, payload):
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         self.send_response(code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
@@ -76,15 +80,10 @@ class Handler(BaseHTTPRequestHandler):
             return self._json(200, {"ok": True, "featured_slots": data.get("featured_slots", [])})
 
         if path == "/api/repos":
-            # Return all featured + note; full list is in README/JSON for now
-            return self._json(
-                200,
-                {
-                    "ok": True,
-                    "featured_slots": data.get("featured_slots", []),
-                    "note": data.get("all_repos_note", ""),
-                },
-            )
+            return self._json(200, {"ok": True, "all_repos": data.get("all_repos", []), "note": data.get("meta", {}).get("notes", "")})
+
+        if path == "/api/all":
+            return self._json(200, {"ok": True, **{k: v for k, v in data.items() if k != "meta"}, "meta": data.get("meta", {})})
 
         if path.startswith("/api/repo/"):
             slug = path.split("/api/repo/", 1)[1].strip()
@@ -96,14 +95,13 @@ class Handler(BaseHTTPRequestHandler):
         return self._json(404, {"ok": False, "error": "not found", "path": path})
 
     def log_message(self, fmt, *args):
-        # Keep logs concise
         print(f"[portfolio-api] {self.address_string()} - {fmt % args}")
 
 
 def main():
     server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     print(f"Portfolio API listening on http://127.0.0.1:{PORT}")
-    print("Endpoints: /api/health, /api/featured, /api/repos, /api/repo/<slug>")
+    print("Endpoints: /api/health, /api/featured, /api/repos, /api/all, /api/repo/<slug>")
     server.serve_forever()
 
 
