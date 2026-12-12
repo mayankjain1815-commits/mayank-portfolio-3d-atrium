@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "owner": "mayankjain1815-commits",
+    "generated_from": "GitHub API snapshot + local project READMEs (see README tables for sources)",
+    "notes": "Single source of truth for portfolio details. Keep in sync with backend/word_atlas/repos.py where applicable."
+  },
+  "featured_slots": [
+    {
+      "slot": "btq",
+      "title": "OmniRoute",
+      "repo": "mayankjain1815-commits/OmniRoute",
+      "url": "https://github.com/mayankjain1815-commits/OmniRoute",
+      "language": "TypeScript",
+      "license": "MIT",
+      "stars": 7,
+      "forks": 0,
+      "topics": ["ai", "anthropic", "cli", "fallback", "llm", "openai", "proxy", "router", "self-hosted", "typescript"],
+      "summary": "Unified AI proxy/router: one OpenAI-compatible endpoint across 291 providers / 516 models, automatic fallback, quota pooling, cost control, ~1.53B free tokens/month budgeting.",
+      "frontend": "Next.js-style dashboard UI (served by the app) showing free-tier budgeting, routing strategies, and provider status; bundled static assets in repo.",
+      "backend": "Node/TypeScript proxy/router service (Express-style or custom server in repo) handling request routing, fallback chains, quota pooling, provider adapters, and budget tracking endpoints.",
+      "architecture": "RTK + Caveman stacked compression (15–95% token savings, ~89% avg). 43 provider pools, 19 routing strategies, pool-dedupe methodology audited biweekly. Live /dashboard/free-tiers with used/remaining. Honest budget math (countable pools + one-time signup credits surfaced separately).",
+      "how_to_run": "See repo README: clone, install deps (Node), configure provider keys, start the server, open dashboard."
+    },
+    {
+      "slot": "shield-tower",
+      "title": "Strix",
+      "repo": "mayankjain1815-commits/strix",
+      "url": "https://github.com/mayankjain1815-commits/strix",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 5,
+      "forks": 0,
+      "topics": ["agent", "ai", "github-actions", "security", "vulnerability-scanning"],
+      "summary": "AI-powered security agent that scans codebases and pull requests for vulnerabilities in CI/CD pipelines.",
+      "frontend": "None embedded (CLI + GitHub Actions integration). Results shown in CI logs, PR annotations, or generated reports depending on workflow.",
+      "backend": "Python agent runtime: orchestrates reconnaissance → exploitation → validation with real PoCs (not regex-only). Multi-agent orchestration; integrates with GitHub Actions / CI pipelines.",
+      "architecture": "Agent-driven pentesting flow: full toolkit (recon, exploit, validate) → multi-agent coordination → real exploit validation (working PoCs). Designed for developers/security teams; false-positive reduction via validation.",
+      "how_to_run": "See repo README (upstream usestrix/strix docs): install via pip/package, set API keys, run against a repo or integrate into GitHub Actions."
+    },
+    {
+      "slot": "bynar",
+      "title": "sih-main (SIH 2026)",
+      "repo": "mayankjain1815-commits/sih-main (fork of Bhushan2318/sih-main)",
+      "url": "https://github.com/mayankjain1815-commits/sih-main",
+      "upstream": "https://github.com/Bhushan2318/sih-main",
+      "language": "Python / FastAPI / React / XGBoost",
+      "license": "MIT (upstream)",
+      "stars": 5,
+      "forks": 0,
+      "topics": [],
+      "summary": "District-level weather forecast verification with SHAP explanations (SIH 2026 PS 26079, MoES). Predicts where medium-range forecasts will bust and explains why.",
+      "frontend": "React app (frontend/ in repo) for visualizing forecasts, risk/bust predictions, SHAP explanations, and district-level views.",
+      "backend": "FastAPI service (backend/ in repo): model inference (XGBoost), data pipelines, SHAP computation, API endpoints for predictions and explanations.",
+      "architecture": "Data → XGBoost model → FastAPI endpoints → React UI. SHAP explanations surface feature contributions for each district forecast bust prediction. Docker/CI workflows present in repo. Synced to upstream Bhushan2318/sih-main commit 28fc079.",
+      "how_to_run": "See repo README: backend (FastAPI) + frontend (React) setup; Docker optional (Dockerfile/render.yaml present)."
+    },
+    {
+      "slot": "map",
+      "title": "AI/ML Portfolio (source)",
+      "repo": "mayankjain1815-commits/ai-ml-portfolio",
+      "url": "https://github.com/mayankjain1815-commits/ai-ml-portfolio",
+      "language": "Python / Flask / pytest / Node 22 / React",
+      "license": "—",
+      "stars": 1,
+      "forks": 0,
+      "topics": ["agents", "ai", "machine-learning", "mlops", "portfolio", "python", "rag"],
+      "summary": "Eight self-contained AI/ML projects plus a Flask Word Atlas API, offline-first demos, 254 tests, CI.",
+      "frontend": "This repo’s landing page is now replaced by the 3D Atrium in mayank-portfolio-3d-atrium; individual projects have their own small frontends (e.g. Orbit Voice Assistant web UI, Model Watch dashboard templates, Disaster Watch dashboard, SENTINEL React/Vite app).",
+      "backend": "Flask Word Atlas API (backend/word_atlas): deterministic 33-world layout, read-only API, embedded offline JSON fallback, cross-system search, aurora theme. Also project-specific backends/dashboards (Flask/Node) per project.",
+      "architecture": "Monorepo of 8 projects (01–08), each self-contained with own README/env/tests. Shared Word Atlas backend serves atlas data. CI runs Python suites + Node tests/builds (SENTINEL). Offline-first demo brains, optional Gemini/real feeds via env keys.",
+      "how_to_run": "See repo README: run Word Atlas (backend), then run each project folder independently (ports 5101/5104/5107/5108–5109 as documented)."
+    }
+  ],
+  "all_repos_note": "Full list with detailed entries is maintained in mayank-portfolio-3d-atrium/README.md and profile README. This JSON is the machine-readable snapshot for the Atrium/frontend to consume."
+}
