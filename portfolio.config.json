@@ -11,7 +11,7 @@
     "intro": "2nd-year EEE student in Bangalore. I build practical AI/ML and backend projects from scratch, with offline-first demos, clear trade-offs, and full run instructions.",
     "bio": [
       "I work across TypeScript infrastructure, Python ML backends, and agent tooling. I care about readable implementations, testable pipelines, and systems that run offline-first with honest upgrade paths.",
-      "Public work includes OmniRoute (routing/proxy), Strix (security agents), SIH 2026 forecast verification (XGBoost + SHAP), and an 8-project AI/ML portfolio with a Flask Word Atlas API. Full details for every repo are in mayank-portfolio-3d-atrium (repo_details.json + local API)."
+      "Featured work includes OmniRoute (TypeScript LLM proxy/router), Movie-Recommendation-System (Flask + scikit-learn content-based recommender), sih-main (Bhushan's SIH 2026 weather forecast verification with XGBoost + SHAP), and jarvis-mac (local-first voice assistant for macOS). Full details for all 26 public repos are in mayank-portfolio-3d-atrium (repo_details.json + local API)."
     ],
     "availability": "Open to internships, hackathons, and collaborations",
     "contactLabel": "Email",
@@ -23,7 +23,7 @@
     "blocks": [
       ["Core stack", ["Python", "TypeScript", "JavaScript", "Flask", "Node.js", "React", "XGBoost", "scikit-learn"]],
       ["What I build", ["Offline-first demos", "RAG & agents", "MLOps/drift", "APIs & testing", "IoT/alerts"]],
-      ["Featured (Atrium slots)", ["OmniRoute (TS): proxy/router + dashboard", "Strix (Python): CI security agent", "sih-main (Py/FastAPI/React/XGBoost): forecast + SHAP", "AI/ML Portfolio (Py/Node): 8 projects + Word Atlas API"]],
+      ["Featured (Atrium slots)", ["OmniRoute (TS): proxy/router + dashboard", "Movie-Recommendation-System (Py/Flask): content-based recommender", "sih-main (Bhushan's SIH 2026, Py/FastAPI/React/XGBoost): forecast + SHAP", "jarvis-mac (Py/macOS): local-first voice assistant"]],
       ["Infrastructure / Tools", ["OmniRoute", "n8n (workflow/agents)", "CITADEL (agent proxy/guardrails)"]],
       ["Security / Agents", ["Strix", "Agent-Memory-Guard", "AI-Slop-Detector", "TrustBoost-PII-Sanitizer", "Doclify", "MirrorGPT"]],
       ["Finance / AI", ["Agent-Wallet-SDK", "AI-Trading-Bot", "Marketinsight"]],
@@ -51,36 +51,36 @@
     },
     {
       "slot": "shield-tower",
-      "title": "Strix",
-      "kind": "Security · Python",
-      "headline": "AI-powered security agent that scans codebases and PRs for vulnerabilities in CI/CD.",
-      "desc": "Repo: mayankjain1815-commits/strix (Apache-2.0, 5★). Frontend: CLI + GitHub Actions integration; results in CI logs, PR annotations, or generated reports depending on workflow. Backend: Python agent runtime orchestrating reconnaissance → exploitation → validation with real PoCs (not regex-only); multi-agent orchestration. Architecture: agent-driven pentesting (full toolkit), multi-agent coordination, real exploit validation to reduce false positives; integrates into CI/CD. How to run: see repo README/upstream usestrix docs (install, API keys, run locally or in Actions). Live: https://github.com/mayankjain1815-commits/strix",
-      "tags": ["Python", "security", "CI/CD", "agents", "PoC validation"],
-      "captions": ["Frontend + Backend", "CI scanning"],
+      "title": "Movie Recommendation System",
+      "kind": "Data/ML · Python/Flask",
+      "headline": "Content-based movie recommender with a Flask web UI, NLP similarity, and DVC-tracked artifacts.",
+      "desc": "Repo: mayankjain1815-commits/Movie-Recommendation-System (GPL-3.0, 6★). Frontend: Flask templates (templates/index.html, home.html, recommend.html) + static JS/CSS autocomplete and recommendation UI; Dockerfile exposes port 5000. Backend: app.py loads Artifacts/nlp_model.pkl + tranform.pkl, builds CountVectorizer + cosine_similarity over Artifacts/main_data.csv, returns top 10 similar titles and TMDB poster via tmdbv3api. Architecture: notebook experiments (EDA, recommender, sentiment on reviews) → DVC-tracked artifacts (main_data.csv, movies.csv, models) → Flask app + pytest suite (tests/). How to run: pip install -r requirements.txt then python app.py (or docker run -p 5000:5000 kalyan45/movierecommend-app). Live: https://github.com/mayankjain1815-commits/Movie-Recommendation-System",
+      "tags": ["Python", "Flask", "scikit-learn", "cosine similarity", "DVC"],
+      "captions": ["Frontend + Backend", "Content-based ML"],
       "role": "Contributor/maintainer (public repo)",
-      "url": "https://github.com/mayankjain1815-commits/strix"
+      "url": "https://github.com/mayankjain1815-commits/Movie-Recommendation-System"
     },
     {
       "slot": "bynar",
-      "title": "sih-main (SIH 2026)",
+      "title": "sih-main (Bhushan's SIH 2026)",
       "kind": "Hackathon ML · Python/React",
-      "headline": "District-level weather forecast verification with SHAP explanations (SIH 2026 national round).",
-      "desc": "Repo: mayankjain1815-commits/sih-main fork of Bhushan2318/sih-main (MIT upstream). Frontend: React app (frontend/) visualizing forecasts, predictions, SHAP explanations, district-level views. Backend: FastAPI (backend/) — XGBoost inference, data pipelines, SHAP computation, prediction/explanation APIs. Architecture: data → XGBoost → FastAPI → React; SHAP per district; Docker/CI in repo. Synced to upstream 28fc079. How to run: run backend (FastAPI) + frontend (React); see README/Docker configs. Live: https://github.com/mayankjain1815-commits/sih-main",
+      "headline": "Bhushan's SIH 2026 weather forecast verification with SHAP explanations — fork synced to upstream.",
+      "desc": "Repo: mayankjain1815-commits/sih-main, fork of Bhushan2318/sih-main (MIT upstream; https://github.com/Bhushan2318/sih-main). Frontend: React app (frontend/) visualizing forecasts, predictions, SHAP explanations, district-level views. Backend: FastAPI (backend/) — XGBoost inference, data pipelines, SHAP computation, prediction/explanation APIs. Architecture: data → XGBoost → FastAPI → React UI; SHAP feature contributions per district; Docker/CI in repo. Fork synced to upstream commit 28fc079; SIH 2026 PS 26079 (MoES): predicts where medium-range forecasts will bust across India and explains why. How to run: run backend (FastAPI) + frontend (React); see README/Docker configs. Live: https://github.com/mayankjain1815-commits/sih-main",
       "tags": ["Python", "FastAPI", "React", "XGBoost", "SHAP"],
       "captions": ["Frontend + Backend", "Explainable ML"],
-      "role": "Team project (public repo/fork)",
+      "role": "Team project (fork of Bhushan2318/sih-main)",
       "url": "https://github.com/mayankjain1815-commits/sih-main"
     },
     {
       "slot": "map",
-      "title": "AI/ML Portfolio (source)",
-      "kind": "Portfolio · Python/Node",
-      "headline": "Eight self-contained AI/ML projects plus a Flask Word Atlas API, offline-first demos, 254 tests, CI.",
-      "desc": "Repo: mayankjain1815-commits/ai-ml-portfolio. Frontend: this 3D Atrium is the new landing page; individual projects include Orbit Voice web UI (Flask static, 5101), Model Watch dashboard (Flask, 5104), Disaster Watch dashboard (Flask, 5107), SENTINEL React/Vite app (5108/5109), plus CLI/REPL tools. Backend: Flask Word Atlas API (backend/word_atlas) + project-specific backends (Flask/Node/SQLite). Architecture: monorepo of 8 projects (01–08) self-contained; Word Atlas serves atlas JSON/API; CI runs Python suites + SENTINEL Node tests/build; offline-first with optional Gemini/real feeds via env. How to run: start Word Atlas in backend/, then run each project folder (see READMEs/ports). All 26 repos (full frontend/backend/architecture): repo_details.json + API (server_8780.py) or repo_viewer.html. Live: https://github.com/mayankjain1815-commits/ai-ml-portfolio",
-      "tags": ["Python", "Flask", "Node 22", "React", "offline-first", "pytest"],
-      "captions": ["Frontend + Backend", "All 26 repos in viewer"],
+      "title": "J.A.R.V.I.S. (jarvis-mac)",
+      "kind": "Agents · Python/macOS",
+      "headline": "Local-first, voice-activated macOS assistant: Ollama reasoning, RAG, SQLite memory, neural voice.",
+      "desc": "Repo: mayankjain1815-commits/jarvis-mac. Frontend: native AppKit character frame player (background-free cutout with blinks, gaze, mood-driven expressions and visemes), rumps menubar, LaunchAgent login service. Backend: main.py + src/ (brain, audio, cognition, memory, tools, vision, security, training) — openwakeword → VAD → faster-whisper STT, Kokoro-82M TTS, Ollama (jarvis-fast / jarvis), ChromaDB + nomic-embed-text RAG, SQLite facts/session logs, tiered JSON-schema tool router (SAFE/CONFIRM), APScheduler briefings. Architecture: 100% local on Apple Silicon, cloud fallback disabled; optional guarded 4-bit LoRA fine-tuning exported to GGUF. How to run: ./setup.sh (or --small-models / --skip-models), then .venv/bin/python main.py --text \"Status report?\" or --voice. Live: https://github.com/mayankjain1815-commits/jarvis-mac",
+      "tags": ["Python", "Ollama", "RAG", "voice", "macOS"],
+      "captions": ["Frontend + Backend", "Local-first agent"],
       "role": "Author",
-      "url": "https://github.com/mayankjain1815-commits/ai-ml-portfolio"
+      "url": "https://github.com/mayankjain1815-commits/jarvis-mac"
     }
   ]
 }

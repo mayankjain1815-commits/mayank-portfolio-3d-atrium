@@ -17,9 +17,9 @@ This repo hosts a **3D WebGL atrium portfolio** (built from the [3d-atrium-portf
 | Slot | Project | Language | What it is | Live / source |
 |------|---------|----------|------------|---------------|
 | `btq` | **OmniRoute** | TypeScript | Unified AI proxy/router across 291 LLM providers, automatic fallback, quota pooling, cost control, ~1.53B free tokens/month budgeting. | github.com/mayankjain1815-commits/OmniRoute |
-| `shield-tower` | **Strix** | Python | AI-powered security agent that scans codebases and PRs for vulnerabilities in CI/CD (agent-driven, not regex walls). | github.com/mayankjain1815-commits/strix |
-| `bynar` | **sih-main (SIH 2026)** | Python / FastAPI / React / XGBoost | District-level weather forecast verification with SHAP explanations — SIH 2026 PS 26079, national round. | github.com/mayankjain1815-commits/sih-main (fork of upstream Bhushan2318/sih-main) |
-| `map` | **AI/ML Portfolio (source)** | Python / Flask / pytest / Node 22 / React | Eight self-contained AI/ML projects + Flask Word Atlas API, offline-first demos, 254 tests, CI. | github.com/mayankjain1815-commits/ai-ml-portfolio |
+| `shield-tower` | **Movie Recommendation System** | Python / Flask / scikit-learn / DVC | Content-based movie recommender: CountVectorizer + cosine similarity, Flask templates + autocomplete UI, DVC artifacts, pytest, Dockerfile. | github.com/mayankjain1815-commits/Movie-Recommendation-System |
+| `bynar` | **sih-main (Bhushan's SIH 2026)** | Python / FastAPI / React / XGBoost | Bhushan's district-level weather forecast verification with SHAP explanations — SIH 2026 PS 26079, synced fork. | github.com/mayankjain1815-commits/sih-main (fork of upstream Bhushan2318/sih-main) |
+| `map` | **J.A.R.V.I.S. (jarvis-mac)** | Python / Ollama / ChromaDB / AppKit | Local-first voice-activated macOS assistant: wake word + Whisper STT, Kokoro TTS, RAG, SQLite memory, tiered tool router, AppKit character UI. | github.com/mayankjain1815-commits/jarvis-mac |
 
 > The template has 4 visual slots (`btq`, `shield-tower`, `bynar`, `map`). The full repo list (all 26 public repos) and per-repo frontend/backend/architecture details are below.
 
@@ -59,10 +59,10 @@ Eight self-contained AI/ML projects built from scratch (no langchain, no Streaml
 | **CleanConnect** | JavaScript | MIT | 1 | Verified waste collection: QR + GPS pickup verification, Civic Points, driver routes, admin analytics. | Pickup proof → civic reward loop; driver routes + admin analytics share one data model. |
 | **Doclify** | Python | AGPL-3.0 | 5 | AI agent that documents codebases by scanning and building per-file structured context. | AST-based repo scan; per-file structured context generated from real code (not guessed prose); inspectable, versionable output. |
 | **Feature-Engine** | Python | BSD-3-Clause | 6 | Python feature-engineering transformers for ML pipelines. | Composable transformers; explicit (not hidden) selection; library-first, usable outside its motivating demo. |
-| **jarvis-mac** | Python | — | 1 | Local assistant experiments for macOS. | Agent loops against desktop context; code-is-documentation. |
+| **jarvis-mac** | Python | — | 1 | Local-first, voice-activated macOS assistant (featured in Atrium slot `map`). | Ollama `jarvis-fast`/`jarvis` reasoning; openwakeword → VAD → faster-whisper STT; Kokoro-82M TTS; ChromaDB + nomic-embed-text RAG; SQLite facts/sessions; tiered SAFE/CONFIRM JSON-schema tool router; native AppKit character UI + rumps menubar; APScheduler briefings; optional guarded 4-bit LoRA → GGUF. All local, cloud fallback disabled. |
 | **Marketinsight** | Python | GPL-3.0 | 5 | Conversational stock-market analysis over financial data. | Retrieval + reasoning layer explaining each insight; source shown behind every insight. |
 | **MirrorGPT** | Python | — | 5 | Personalized agent mirroring user's facts, speaking style, voice. | Agent profile from user facts/style; voice + text on one pipeline; deterministic fallback with no key. |
-| **Movie-Recommendation-System** | Jupyter Notebook | GPL-3.0 | 6 | Personalized movie suggestions from interaction history. | Classic recommendation notebook; data-to-product bridge. |
+| **Movie-Recommendation-System** | Jupyter Notebook / Python | GPL-3.0 | 6 | Content-based movie recommender with Flask web UI (featured in Atrium slot `shield-tower`). | EDA / recommender / sentiment notebooks → DVC-tracked artifacts (`main_data.csv`, `nlp_model.pkl`, `tranform.pkl`) → `app.py` CountVectorizer + cosine similarity, top-10 suggestions + tmdbv3api poster; Flask templates + static autocomplete/recommend JS; `tests/` pytest suite; Dockerfile (port 5000). |
 | **n8n** | TypeScript | Other | 4 | Self-hosted AI agent/workflow platform (clone maintained independently). | Workflow automation with AI agents; self-hosted or cloud. |
 | **Next-Role** | Python | MIT | 5 | CV + job description → tailored resume, interview prep, day-of battlecard. | Role context retrieved before drafting; one grounded context bundle → resume + prep + battlecard. |
 | **sentinel-iot-disaster-command** | JavaScript | — | 1 | Standalone IoT early-warning command repo (upstream of portfolio project 08). | Three-node ESP32/LoRa early-warning concept; companion to portfolio 08 (bug fixes live in portfolio copy). |
@@ -170,8 +170,8 @@ python3 server.py   # http://127.0.0.1:8778
 ```
 
 - `GET /api/health`
-- `GET /api/featured` — the 4 Atrium slots (OmniRoute, Strix, sih-main, AI/ML Portfolio) with full fields
+- `GET /api/featured` — the 4 Atrium slots (OmniRoute, Movie-Recommendation-System, sih-main, jarvis-mac) with full fields
 - `GET /api/repos` — featured list + note
-- `GET /api/repo/<slug>` — e.g. `/api/repo/OmniRoute`, `/api/repo/strix`, `/api/repo/sih-main`, `/api/repo/ai-ml-portfolio`
+- `GET /api/repo/<slug>` — e.g. `/api/repo/OmniRoute`, `/api/repo/Movie-Recommendation-System`, `/api/repo/sih-main`, `/api/repo/jarvis-mac`
 
 **Data contract (what you get per repo):** `title`, `repo`, `url`, `upstream` (if any), `language`, `license`, `stars`, `forks`, `topics`, `summary`, `frontend`, `backend`, `architecture`, `how_to_run`, plus `slot` context. Update `repo_details.json` whenever GitHub stats or project details change so the Atrium never shows stale/wrong info.

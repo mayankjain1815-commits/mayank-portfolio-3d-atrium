@@ -110,9 +110,11 @@ const aboutObj = {
 
 aboutJs = replaceBalanced(aboutJs, "var h={", JSON.stringify(aboutObj));
 const label = cfg.about.contactLabel || "Email";
-aboutJs = aboutJs
-  .replace(/(?:`GitHub`|"GitHub"|`Email`|"Email")/g, JSON.stringify(label))
-  .replace(/(?:`GITHUB`|"GITHUB"|`EMAIL`|"EMAIL")/g, JSON.stringify(label.toUpperCase()));
+// Only the first label in the contact row is the email label; the second is the GitHub profile link.
+aboutJs = aboutJs.replace(
+  /(function T\(\)\{[\s\S]*?label:)(?:"Email"|"GitHub"|`Email`|`GitHub`)([\s\S]*?label:)(?:"Email"|"GitHub"|`Email`|`GitHub`)/,
+  (_m, head, tail) => `${head}${JSON.stringify(label)}${tail}${JSON.stringify("GitHub")}`
+);
 
 fs.writeFileSync(aboutJsPath, aboutJs);
 console.log("updated", path.basename(aboutJsPath));
