@@ -11,30 +11,128 @@
     "intro": "2nd-year EEE student in Bangalore. I build practical AI/ML and backend projects from scratch, with offline-first demos, clear trade-offs, and full run instructions.",
     "bio": [
       "I work across TypeScript infrastructure, Python ML backends, and agent tooling. I care about readable implementations, testable pipelines, and systems that run offline-first with honest upgrade paths.",
-      "Featured work includes OmniRoute (TypeScript LLM proxy/router), Movie-Recommendation-System (Flask + scikit-learn content-based recommender), sih-main (Bhushan's SIH 2026 weather forecast verification with XGBoost + SHAP), and jarvis-mac (local-first voice assistant for macOS). Full details for all 26 public repos are in mayank-portfolio-3d-atrium (repo_details.json + local API)."
+      "Featured work in the 3D Atrium (10 curated slots) includes OmniRoute (TypeScript LLM proxy/router), Movie-Recommendation-System (Flask + scikit-learn content-based recommender), sih-main (Bhushan's SIH 2026 weather forecast verification with XGBoost + SHAP), jarvis-mac (local-first voice assistant for macOS), AERA-1 (AI-native 6G PHY RTL), the original AI/ML portfolio, CITADEL, Agent-Memory-Guard, TrustBoost-PII-Sanitizer, and Doclify. Full details for all 26 public repos are in mayank-portfolio-3d-atrium (repo_details.json + local API)."
     ],
     "availability": "Open to internships, hackathons, and collaborations",
     "contactLabel": "Email",
     "contactValue": "mayankjain1815@gmail.com",
     "links": [
-      ["GitHub", "https://github.com/mayankjain1815-commits"]
+      [
+        "GitHub",
+        "https://github.com/mayankjain1815-commits"
+      ]
     ],
-    "scope": ["Backend", "AI/ML", "Agents", "Systems"],
+    "scope": [
+      "Backend",
+      "AI/ML",
+      "Agents",
+      "Systems"
+    ],
     "blocks": [
-      ["Core stack", ["Python", "TypeScript", "JavaScript", "Flask", "Node.js", "React", "XGBoost", "scikit-learn"]],
-      ["What I build", ["Offline-first demos", "RAG & agents", "MLOps/drift", "APIs & testing", "IoT/alerts"]],
-      ["Featured (Atrium slots)", ["OmniRoute (TS): proxy/router + dashboard", "Movie-Recommendation-System (Py/Flask): content-based recommender", "sih-main (Bhushan's SIH 2026, Py/FastAPI/React/XGBoost): forecast + SHAP", "jarvis-mac (Py/macOS): local-first voice assistant"]],
-      ["Infrastructure / Tools", ["OmniRoute", "n8n (workflow/agents)", "CITADEL (agent proxy/guardrails)"]],
-      ["Security / Agents", ["Strix", "Agent-Memory-Guard", "AI-Slop-Detector", "TrustBoost-PII-Sanitizer", "Doclify", "MirrorGPT"]],
-      ["Finance / AI", ["Agent-Wallet-SDK", "AI-Trading-Bot", "Marketinsight"]],
-      ["ML / Data", ["Feature-Engine", "Movie-Recommendation-System", "ignite (fork)"]],
-      ["Apps / Civic / Media", ["CleanConnect", "Next-Role", "ShoppingGPT", "Synapse", "jarvis-mac"]],
-      ["Hardware / IoT", ["aera-1 (SystemVerilog)", "sentinel-iot-disaster-command"]],
-      ["Portfolio repos", ["mayank-portfolio-3d-atrium (this site)", "ai-ml-portfolio (source)", "mayankjain1815-commits (profile)"]],
-      ["Full details (tree view)", ["All 26 repos (grouped): run `python3 backend/server_8780.py` then `python3 serve.py` and open http://127.0.0.1:8779/repo_viewer.html (Frontend/Backend/Architecture per repo). Source of truth: repo_details.json (+ sync_repo_details.py)."]]
-
-
-
+      [
+        "Core stack",
+        [
+          "Python",
+          "TypeScript",
+          "JavaScript",
+          "Flask",
+          "Node.js",
+          "React",
+          "XGBoost",
+          "scikit-learn"
+        ]
+      ],
+      [
+        "What I build",
+        [
+          "Offline-first demos",
+          "RAG & agents",
+          "MLOps/drift",
+          "APIs & testing",
+          "IoT/alerts"
+        ]
+      ],
+      [
+        "Featured (Atrium slots)",
+        [
+          "OmniRoute (TS): proxy/router + dashboard",
+          "Movie-Recommendation-System (Py/Flask): content-based recommender",
+          "sih-main (Bhushan's SIH 2026, Py/FastAPI/React/XGBoost): forecast + SHAP",
+          "jarvis-mac (Py/macOS): local-first voice assistant",
+          "aera-1 (SystemVerilog): AI-native 6G PHY receive tile",
+          "ai-ml-portfolio (Py/Flask): original AI/ML portfolio",
+          "CITADEL (JS/Node): coding-agent control plane",
+          "Agent-Memory-Guard (Py): memory poisoning defense",
+          "TrustBoost-PII-Sanitizer (HTML/JS): PII egress check",
+          "Doclify (Py): codebase documentation agent"
+        ]
+      ],
+      [
+        "Infrastructure / Tools",
+        [
+          "OmniRoute",
+          "n8n (workflow/agents)",
+          "CITADEL (agent proxy/guardrails)"
+        ]
+      ],
+      [
+        "Security / Agents",
+        [
+          "Strix",
+          "Agent-Memory-Guard",
+          "AI-Slop-Detector",
+          "TrustBoost-PII-Sanitizer",
+          "Doclify",
+          "MirrorGPT"
+        ]
+      ],
+      [
+        "Finance / AI",
+        [
+          "Agent-Wallet-SDK",
+          "AI-Trading-Bot",
+          "Marketinsight"
+        ]
+      ],
+      [
+        "ML / Data",
+        [
+          "Feature-Engine",
+          "Movie-Recommendation-System",
+          "ignite (fork)"
+        ]
+      ],
+      [
+        "Apps / Civic / Media",
+        [
+          "CleanConnect",
+          "Next-Role",
+          "ShoppingGPT",
+          "Synapse",
+          "jarvis-mac"
+        ]
+      ],
+      [
+        "Hardware / IoT",
+        [
+          "aera-1 (SystemVerilog)",
+          "sentinel-iot-disaster-command"
+        ]
+      ],
+      [
+        "Portfolio repos",
+        [
+          "mayank-portfolio-3d-atrium (this site)",
+          "ai-ml-portfolio (source)",
+          "mayankjain1815-commits (profile)"
+        ]
+      ],
+      [
+        "Full details (tree view)",
+        [
+          "All 26 repos (grouped): run `python3 backend/server_8780.py` then `python3 serve.py` and open http://127.0.0.1:8779/repo_viewer.html (Frontend/Backend/Architecture per repo). Source of truth: repo_details.json (+ sync_repo_details.py)."
+        ]
+      ]
     ]
   },
   "projects": [
@@ -44,8 +142,17 @@
       "kind": "Infrastructure · TypeScript",
       "headline": "Unified AI proxy/router across 291 providers with fallback, pooling, and cost control.",
       "desc": "Repo: mayankjain1815-commits/OmniRoute (MIT, 7★). Frontend: Next.js-style dashboard UI bundled in repo showing free-tier budgeting, routing strategies, and provider status. Backend: Node/TypeScript proxy/router service — request routing, fallback chains, quota pooling, provider adapters, budget tracking endpoints. Architecture: RTK + Caveman stacked compression (15–95% token savings, ~89% avg); 43 provider pools; 19 routing strategies; pool-dedupe audited biweekly; live /dashboard/free-tiers used/remaining (honest math). How to run: clone repo, install Node deps, configure provider keys, start server, open dashboard (see README). Live: https://github.com/mayankjain1815-commits/OmniRoute",
-      "tags": ["TypeScript", "LLM routing", "fallback", "proxy", "dashboard"],
-      "captions": ["Frontend + Backend", "Reliable routing"],
+      "tags": [
+        "TypeScript",
+        "LLM routing",
+        "fallback",
+        "proxy",
+        "dashboard"
+      ],
+      "captions": [
+        "Frontend + Backend",
+        "Reliable routing"
+      ],
       "role": "Contributor/maintainer (public repo)",
       "url": "https://github.com/mayankjain1815-commits/OmniRoute"
     },
@@ -55,8 +162,17 @@
       "kind": "Data/ML · Python/Flask",
       "headline": "Content-based movie recommender with a Flask web UI, NLP similarity, and DVC-tracked artifacts.",
       "desc": "Repo: mayankjain1815-commits/Movie-Recommendation-System (GPL-3.0, 6★). Frontend: Flask templates (templates/index.html, home.html, recommend.html) + static JS/CSS autocomplete and recommendation UI; Dockerfile exposes port 5000. Backend: app.py loads Artifacts/nlp_model.pkl + tranform.pkl, builds CountVectorizer + cosine_similarity over Artifacts/main_data.csv, returns top 10 similar titles and TMDB poster via tmdbv3api. Architecture: notebook experiments (EDA, recommender, sentiment on reviews) → DVC-tracked artifacts (main_data.csv, movies.csv, models) → Flask app + pytest suite (tests/). How to run: pip install -r requirements.txt then python app.py (or docker run -p 5000:5000 kalyan45/movierecommend-app). Live: https://github.com/mayankjain1815-commits/Movie-Recommendation-System",
-      "tags": ["Python", "Flask", "scikit-learn", "cosine similarity", "DVC"],
-      "captions": ["Frontend + Backend", "Content-based ML"],
+      "tags": [
+        "Python",
+        "Flask",
+        "scikit-learn",
+        "cosine similarity",
+        "DVC"
+      ],
+      "captions": [
+        "Frontend + Backend",
+        "Content-based ML"
+      ],
       "role": "Contributor/maintainer (public repo)",
       "url": "https://github.com/mayankjain1815-commits/Movie-Recommendation-System"
     },
@@ -66,8 +182,17 @@
       "kind": "Hackathon ML · Python/React",
       "headline": "Bhushan's SIH 2026 weather forecast verification with SHAP explanations — fork synced to upstream.",
       "desc": "Repo: mayankjain1815-commits/sih-main, fork of Bhushan2318/sih-main (MIT upstream; https://github.com/Bhushan2318/sih-main). Frontend: React app (frontend/) visualizing forecasts, predictions, SHAP explanations, district-level views. Backend: FastAPI (backend/) — XGBoost inference, data pipelines, SHAP computation, prediction/explanation APIs. Architecture: data → XGBoost → FastAPI → React UI; SHAP feature contributions per district; Docker/CI in repo. Fork synced to upstream commit 28fc079; SIH 2026 PS 26079 (MoES): predicts where medium-range forecasts will bust across India and explains why. How to run: run backend (FastAPI) + frontend (React); see README/Docker configs. Live: https://github.com/mayankjain1815-commits/sih-main",
-      "tags": ["Python", "FastAPI", "React", "XGBoost", "SHAP"],
-      "captions": ["Frontend + Backend", "Explainable ML"],
+      "tags": [
+        "Python",
+        "FastAPI",
+        "React",
+        "XGBoost",
+        "SHAP"
+      ],
+      "captions": [
+        "Frontend + Backend",
+        "Explainable ML"
+      ],
       "role": "Team project (fork of Bhushan2318/sih-main)",
       "url": "https://github.com/mayankjain1815-commits/sih-main"
     },
@@ -77,10 +202,139 @@
       "kind": "Agents · Python/macOS",
       "headline": "Local-first, voice-activated macOS assistant: Ollama reasoning, RAG, SQLite memory, neural voice.",
       "desc": "Repo: mayankjain1815-commits/jarvis-mac. Frontend: native AppKit character frame player (background-free cutout with blinks, gaze, mood-driven expressions and visemes), rumps menubar, LaunchAgent login service. Backend: main.py + src/ (brain, audio, cognition, memory, tools, vision, security, training) — openwakeword → VAD → faster-whisper STT, Kokoro-82M TTS, Ollama (jarvis-fast / jarvis), ChromaDB + nomic-embed-text RAG, SQLite facts/session logs, tiered JSON-schema tool router (SAFE/CONFIRM), APScheduler briefings. Architecture: 100% local on Apple Silicon, cloud fallback disabled; optional guarded 4-bit LoRA fine-tuning exported to GGUF. How to run: ./setup.sh (or --small-models / --skip-models), then .venv/bin/python main.py --text \"Status report?\" or --voice. Live: https://github.com/mayankjain1815-commits/jarvis-mac",
-      "tags": ["Python", "Ollama", "RAG", "voice", "macOS"],
-      "captions": ["Frontend + Backend", "Local-first agent"],
+      "tags": [
+        "Python",
+        "Ollama",
+        "RAG",
+        "voice",
+        "macOS"
+      ],
+      "captions": [
+        "Frontend + Backend",
+        "Local-first agent"
+      ],
       "role": "Author",
       "url": "https://github.com/mayankjain1815-commits/jarvis-mac"
+    },
+    {
+      "slot": "aera-tile",
+      "title": "AERA-1",
+      "kind": "Hardware/RTL · SystemVerilog",
+      "headline": "Open AI-native 6G PHY receive tile — from bit-exact model to RTL with measured sky130 area.",
+      "desc": "Repo: mayankjain1815-commits/aera-1 (1★). Frontend: no graphical UI; the readable front end is the Markdown design contract (chip/ARCHITECTURE.md) and measured results (chip/RESULTS.md), with the antenna compression + OFDM signal-processing front end in the Python model. Backend: Python 3.13 link-level model in chip/model/ (nr_neural_rx.py, qam.py, coded.py, budget.py, robustness.py); FP8 E4M3 bit-true reference and cosimulation in chip/bittrue/; SystemVerilog RTL + Verilator testbenches in chip/rtl/; Yosys + sky130 synthesis in chip/synth/. Architecture: per-slot receive chain antenna compression → CP-OFDM (4096 FFT, 30 kHz SCS, 100 MHz) → inline bounded-attention neural receiver → soft LLR demapper; FP8 E4M3 weights/activations with FP16 accumulate; v0.1 designs for 64 gNB RX antennas compressed to 8 streams; measured +0.73 to +1.87 dB BER gain over LS+MMSE at 0–20 dB SNR, verified with Yosys 0.71 and Verilator 5.054. How to run: ./scripts/reproduce.sh (see README and chip/RESULTS.md). Live: https://github.com/mayankjain1815-commits/aera-1",
+      "tags": [
+        "SystemVerilog",
+        "6G PHY",
+        "FP8",
+        "Verilator",
+        "sky130"
+      ],
+      "captions": [
+        "Design contract + results",
+        "Model to RTL"
+      ],
+      "role": "Author",
+      "url": "https://github.com/mayankjain1815-commits/aera-1"
+    },
+    {
+      "slot": "ai-ml-archive",
+      "title": "AI/ML Portfolio (original)",
+      "kind": "Portfolio · Python/Flask",
+      "headline": "The original AI/ML portfolio preserved with full history — self-contained projects, offline-first demos, 254 tests, CI.",
+      "desc": "Repo: mayankjain1815-commits/ai-ml-portfolio (1★); live archive: https://mayankjain1815-commits.github.io/ai-ml-portfolio/. Frontend: per-project UIs — Orbit Voice Assistant web UI (Flask static), Model Watch Flask dashboard, Disaster Watch Flask dashboard, SENTINEL React/Vite app, plus CLI/REPL tools; this 3D Atrium is now the landing page. Backend: Flask Word Atlas API (backend/word_atlas) for 33-world atlas data; project-specific Flask/Node/SQLite backends and dashboards (ports 5101, 5104, 5107, 5108/5109, etc.). Architecture: self-contained project folders 01–08 (each with its own README/.env/tests), offline-first demo brains with optional Gemini/real feeds, CI with Python 3.13 suites plus SENTINEL Node 22 tests/build, 254 tests. How to run: see repo README — run Word Atlas in backend/, then each project folder independently.",
+      "tags": [
+        "Python",
+        "Flask",
+        "RAG",
+        "254 tests",
+        "offline-first"
+      ],
+      "captions": [
+        "Archived portfolio",
+        "Self-contained projects"
+      ],
+      "role": "Author",
+      "url": "https://github.com/mayankjain1815-commits/ai-ml-portfolio"
+    },
+    {
+      "slot": "citadel",
+      "title": "CITADEL",
+      "kind": "Infrastructure/Agents · JavaScript/Node",
+      "headline": "Open-source operating layer for Claude Code and OpenAI Codex that routes and hardens agent requests against real repositories.",
+      "desc": "Repo: mayankjain1815-commits/CITADEL (MIT, 5★). Frontend: CLI/config-driven interface (see repo README). Backend: JavaScript/Node control plane that routes coding-agent requests and checks against the real repository before execution; CI/workflow guardrails. Architecture: hardened proxy/control plane for coding agents, with repo-aware checks and pre-execution policy enforcement. Live: https://github.com/mayankjain1815-commits/CITADEL",
+      "tags": [
+        "JavaScript",
+        "agents",
+        "guardrails",
+        "proxy",
+        "Claude Code"
+      ],
+      "captions": [
+        "Agent control plane",
+        "Repo-aware checks"
+      ],
+      "role": "Author",
+      "url": "https://github.com/mayankjain1815-commits/CITADEL"
+    },
+    {
+      "slot": "memory-guard",
+      "title": "Agent Memory Guard",
+      "kind": "Security/Agents · Python",
+      "headline": "Runtime defense that catches AI memory poisoning attacks, even after a context reset.",
+      "desc": "Repo: mayankjain1815-commits/Agent-Memory-Guard (Apache-2.0, 5★). Frontend: CLI/library API (no dedicated web UI). Backend: Python runtime/policy checks enforcing memory write boundaries; explicit, testable offline policy decisions. Architecture: treats memory writes as untrusted and detects poisoning that survives context reset, with explicit and testable policy decisions. Live: https://github.com/mayankjain1815-commits/Agent-Memory-Guard",
+      "tags": [
+        "Python",
+        "OWASP",
+        "memory poisoning",
+        "guardrails",
+        "security"
+      ],
+      "captions": [
+        "Runtime defense",
+        "Memory integrity"
+      ],
+      "role": "Author",
+      "url": "https://github.com/mayankjain1815-commits/Agent-Memory-Guard"
+    },
+    {
+      "slot": "pii-sanitizer",
+      "title": "TrustBoost PII Sanitizer",
+      "kind": "Security · HTML/JS",
+      "headline": "Inspection layer between agents and LLMs that detects and sanitizes raw PII before it leaves your pipeline.",
+      "desc": "Repo: mayankjain1815-commits/TrustBoost-PII-Sanitizer (MIT, 6★). Frontend: HTML/JS demo UI. Backend: PII detection and sanitization logic as implemented in the repo. Architecture: sits on the agent→model boundary, detecting and sanitizing raw PII before egress — a small inspection layer with high impact. Live: https://github.com/mayankjain1815-commits/TrustBoost-PII-Sanitizer",
+      "tags": [
+        "HTML/JS",
+        "PII",
+        "privacy",
+        "agents",
+        "sanitizer"
+      ],
+      "captions": [
+        "Agent → LLM boundary",
+        "PII egress check"
+      ],
+      "role": "Author",
+      "url": "https://github.com/mayankjain1815-commits/TrustBoost-PII-Sanitizer"
+    },
+    {
+      "slot": "doclify",
+      "title": "Doclify",
+      "kind": "Developer Tools · Python",
+      "headline": "AI agent that documents software projects by scanning a codebase and building structured per-file context.",
+      "desc": "Repo: mayankjain1815-commits/Doclify (AGPL-3.0, 5★). Frontend: CLI/tooling (no web UI specified in the repo description). Backend: Python agent — AST/repo scan → structured per-file context → generated docs from real code, inspectable and versionable. Architecture: repo scan + AST → per-file structured context → documentation generation pipeline with reviewable outputs. Live: https://github.com/mayankjain1815-commits/Doclify",
+      "tags": [
+        "Python",
+        "AST",
+        "codebase",
+        "documentation",
+        "agent"
+      ],
+      "captions": [
+        "Codebase scan",
+        "Structured docs"
+      ],
+      "role": "Author",
+      "url": "https://github.com/mayankjain1815-commits/Doclify"
     }
   ]
 }

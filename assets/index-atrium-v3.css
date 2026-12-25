@@ -4,3 +4,7 @@ article h1.font-display{text-wrap:wrap;min-width:0;width:100%}
 @media (min-width:768px){article h1.font-display{font-size:clamp(34px,4.2vw,56px)}}
 
 body:has(article[data-about]) span[class*="col-start-9"][class*="31ch"]{display:none}
+@media (max-width:1023px){body:not(:has(article[data-about])) span[class*="col-start-9"][class*="31ch"]{display:none}}
+@media (max-width:1023px){body:not(:has(article[data-about])) div[class*="md:hidden"][class*="pb-5"]>div:nth-of-type(2){margin-bottom:12px}}
+
+body:has(article[data-about]) footer[data-motion="hint"]{display:none}

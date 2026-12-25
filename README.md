@@ -4,7 +4,7 @@
 - **Email:** mayankjain1815@gmail.com
 - **GitHub:** https://github.com/mayankjain1815-commits
 
-This repo hosts a **3D WebGL atrium portfolio** (built from the [3d-atrium-portfolio-template](https://github.com/pavanjoshi914/3d-atrium-portfolio-template) by Pavan Joshi), customized for Mayank Jain. The atrium scene is the curated front door (4 featured slots); every repo below stays live and linked — nothing is removed.
+This repo hosts a **3D WebGL atrium portfolio** (built from the [3d-atrium-portfolio-template](https://github.com/pavanjoshi914/3d-atrium-portfolio-template) by Pavan Joshi), customized for Mayank Jain. The atrium scene is the curated front door (10 featured slots); every repo below stays live and linked — nothing is removed.
 
 - **Local preview:** `python3 serve.py` → http://127.0.0.1:8779/ (SPA fallback enabled)
 - **Content source:** `portfolio.config.json` → re-apply with `node scripts/apply-config.mjs`
@@ -12,16 +12,22 @@ This repo hosts a **3D WebGL atrium portfolio** (built from the [3d-atrium-portf
 
 ---
 
-## Featured on the atrium landing page (4 visual slots)
+## Featured on the atrium landing page (10 visual slots)
 
 | Slot | Project | Language | What it is | Live / source |
 |------|---------|----------|------------|---------------|
-| `btq` | **OmniRoute** | TypeScript | Unified AI proxy/router across 291 LLM providers, automatic fallback, quota pooling, cost control, ~1.53B free tokens/month budgeting. | github.com/mayankjain1815-commits/OmniRoute |
+| `btq` | **OmniRoute** | TypeScript | Unified AI proxy/router across 291 LLM providers, automatic fallback, quota pooling, cost control. | github.com/mayankjain1815-commits/OmniRoute |
 | `shield-tower` | **Movie Recommendation System** | Python / Flask / scikit-learn / DVC | Content-based movie recommender: CountVectorizer + cosine similarity, Flask templates + autocomplete UI, DVC artifacts, pytest, Dockerfile. | github.com/mayankjain1815-commits/Movie-Recommendation-System |
 | `bynar` | **sih-main (Bhushan's SIH 2026)** | Python / FastAPI / React / XGBoost | Bhushan's district-level weather forecast verification with SHAP explanations — SIH 2026 PS 26079, synced fork. | github.com/mayankjain1815-commits/sih-main (fork of upstream Bhushan2318/sih-main) |
 | `map` | **J.A.R.V.I.S. (jarvis-mac)** | Python / Ollama / ChromaDB / AppKit | Local-first voice-activated macOS assistant: wake word + Whisper STT, Kokoro TTS, RAG, SQLite memory, tiered tool router, AppKit character UI. | github.com/mayankjain1815-commits/jarvis-mac |
+| `aera-tile` | **AERA-1** | SystemVerilog / Python | Open AI-native 6G PHY receive tile: antenna compression → CP-OFDM → neural receiver → soft demapper, model to bit-exact RTL with measured sky130 area. | github.com/mayankjain1815-commits/aera-1 |
+| `ai-ml-archive` | **AI/ML Portfolio (original)** | Python / Flask / React | The original AI/ML portfolio preserved with full history: self-contained projects 01–08, Flask Word Atlas API, offline-first demos, 254 tests, CI. | github.com/mayankjain1815-commits/ai-ml-portfolio |
+| `citadel` | **CITADEL** | JavaScript / Node | Open-source operating layer for Claude Code and OpenAI Codex: routes and hardens coding-agent requests against real repositories. | github.com/mayankjain1815-commits/CITADEL |
+| `memory-guard` | **Agent Memory Guard** | Python | Runtime defense that catches AI memory poisoning attacks, even after a context reset. | github.com/mayankjain1815-commits/Agent-Memory-Guard |
+| `pii-sanitizer` | **TrustBoost PII Sanitizer** | HTML / JS | Inspection layer between agents and LLMs that detects and sanitizes raw PII before egress. | github.com/mayankjain1815-commits/TrustBoost-PII-Sanitizer |
+| `doclify` | **Doclify** | Python | AI agent that documents software projects by scanning a codebase and building structured per-file context. | github.com/mayankjain1815-commits/Doclify |
 
-> The template has 4 visual slots (`btq`, `shield-tower`, `bynar`, `map`). The full repo list (all 26 public repos) and per-repo frontend/backend/architecture details are below.
+> Slots are defined in `portfolio.config.json` (shapes registered in the scene bundle, media aliases in the project shell). The full repo list (all 26 public repos) and per-repo frontend/backend/architecture details are below.
 
 ---
 
@@ -170,8 +176,8 @@ python3 server.py   # http://127.0.0.1:8778
 ```
 
 - `GET /api/health`
-- `GET /api/featured` — the 4 Atrium slots (OmniRoute, Movie-Recommendation-System, sih-main, jarvis-mac) with full fields
+- `GET /api/featured` — the 10 Atrium slots with full fields
 - `GET /api/repos` — featured list + note
-- `GET /api/repo/<slug>` — e.g. `/api/repo/OmniRoute`, `/api/repo/Movie-Recommendation-System`, `/api/repo/sih-main`, `/api/repo/jarvis-mac`
+- `GET /api/repo/<slug>` — e.g. `/api/repo/OmniRoute`, `/api/repo/aera-1`, `/api/repo/Doclify`
 
 **Data contract (what you get per repo):** `title`, `repo`, `url`, `upstream` (if any), `language`, `license`, `stars`, `forks`, `topics`, `summary`, `frontend`, `backend`, `architecture`, `how_to_run`, plus `slot` context. Update `repo_details.json` whenever GitHub stats or project details change so the Atrium never shows stale/wrong info.

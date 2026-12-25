@@ -12,6 +12,12 @@ const SLOT_SHAPE = {
   "shield-tower": "shieldTower",
   bynar: "bynar",
   map: "map",
+  "aera-tile": "aeraTile",
+  "ai-ml-archive": "aiMlArchive",
+  citadel: "citadel",
+  "memory-guard": "memoryGuard",
+  "pii-sanitizer": "piiSanitizer",
+  doclify: "doclify",
 };
 
 function findAsset(prefix) {
@@ -136,14 +142,14 @@ console.log("updated favicon.svg & projects/Bynar logo.svg");
 
 // 5. Update sitemap.xml & robots.txt
 const origin = `https://${cfg.identity.domain}`;
+const workUrls = cfg.projects
+  .map((p) => `  <url><loc>${origin}/work/${p.slot}</loc></url>`)
+  .join("\n");
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${origin}/</loc></url>
   <url><loc>${origin}/about</loc></url>
-  <url><loc>${origin}/work/btq</loc></url>
-  <url><loc>${origin}/work/shield-tower</loc></url>
-  <url><loc>${origin}/work/bynar</loc></url>
-  <url><loc>${origin}/work/map</loc></url>
+${workUrls}
 </urlset>
 `;
 const robots = `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`;

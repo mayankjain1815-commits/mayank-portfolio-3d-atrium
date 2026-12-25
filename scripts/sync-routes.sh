@@ -5,7 +5,10 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
-for route in about work/btq work/shield-tower work/bynar work/map contact; do
+for route in about \
+  work/btq work/shield-tower work/bynar work/map \
+  work/aera-tile work/ai-ml-archive work/citadel work/memory-guard \
+  work/pii-sanitizer work/doclify contact; do
   mkdir -p "$ROOT/$route"
   cp "$ROOT/index.html" "$ROOT/$route/index.html"
 done
